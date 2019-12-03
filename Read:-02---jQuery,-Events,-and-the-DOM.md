@@ -24,7 +24,7 @@
 * **chaining**: using several methods on the same element(s), separated by dot notation. 
     * can be used for methods that update, but not methods that retrieve information
     * the chain will break if only one method does not run
-
+* 
 
 
 Attribution: from 'Javascript and jQuery: Interactive Front End Web Development', by Jon Duckett
