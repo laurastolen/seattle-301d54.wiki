@@ -7,7 +7,7 @@
     * all of these tasks are performed by jquery methods
 * the function `jQuery()`, often abbreviated `$()`, finds elements on the page. It takes one parameter, a CSS-style selector, and it creates an _object_ called jQuery which holds a reference to the selected element(s)
 * the jQuery object has numerous built-in methods that we use to manipulate the selected elements:
-    * the desired method is added with a member operated, and each method takes parameters that affect its purpose
+    * the desired method is added with a member operator, and each method takes parameters that affect its purpose
     * examples of jquery methods are: .addClass(), removeClass(), on(), click(), text()...
     * methods effect all elements that are selected without having to loop
 * minification: the process of removing unnecessary spaces and characters from a file, decreasing download times but increasing difficulty of reading the file
@@ -37,6 +37,10 @@
 * the .on() method is the jQuery event handler. It adds an event listener to the element selected, and it takes two parameters:(1) the event to respond to (eg 'click'), and (2) the code you want run on that event (whether a named or anonymous function)
     * some of the most common events are: input, keydown, keyup, click, mouseover, hover, submit, select, ready, error...
 * the _event object_ has properties and methods that provide info about the event itself.
+### Including jQuery
+* In addition to having a jQuery file hosted in your site, you can include a version hosted by a CDN, which uses a server nearer to user's location in order to minimize distance data travels
+* Script tags should be placed just prior to the closing body tag, because when a browser starts downloading a JS file, it will pause page layout and other downloads until the script is complete.
+    * Furthermore, for a script to access HTML content, the HTML has to have been loaded. If a script tries to access an element before it's loaded, an error will occur.
 
 
 Attribution: from 'Javascript and jQuery: Interactive Front End Web Development', by Jon Duckett
