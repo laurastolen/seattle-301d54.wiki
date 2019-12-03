@@ -24,7 +24,19 @@
 * **chaining**: using several methods on the same element(s), separated by dot notation. 
     * can be used for methods that update, but not methods that retrieve information
     * the chain will break if only one method does not run
-* 
+* the .ready() method checks that the DOM has finished loading before running. An alternative to this is .load() which checks for readiness of all resources such as images and CSS. Another way is to place your script tag just prior to the closing body tag, at which point the DOM will have loaded.
+    * a shorthand way to write `$(document).ready()` is simply `$(function(){...});`
+* methods that update the content of elements: .html(), .text(), .replaceWith(), .remove()
+* methods to insert new elements: .before(), .after(), .prepend(), .append()
+* methods to get and set attribute values: .attr(), .addClass(), .removeAttr(), .removeClass()
+* the .css() method allows us to access and change the values of elements' CSS properties:
+    * to get the value: `var color = $('li').css('background-color');` (this will store an RGB value in the color variable)
+    * to change the value: `$('li').css('background-color', '#272727');`
+    * .css() also allows us to update CSS rules
+* the .each() method allows a loop-like behavior on a group of elements. It takes a single parameter, which is the function you want run on each element.
+* the .on() method is the jQuery event handler. It adds an event listener to the element selected, and it takes two parameters:(1) the event to respond to (eg 'click'), and (2) the code you want run on that event (whether a named or anonymous function)
+    * some of the most common events are: input, keydown, keyup, click, mouseover, hover, submit, select, ready, error...
+* the _event object_ has properties and methods that provide info about the event itself.
 
 
 Attribution: from 'Javascript and jQuery: Interactive Front End Web Development', by Jon Duckett
