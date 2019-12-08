@@ -7,7 +7,16 @@
 
 ### npm 
 * npm is a package manager that is bundled and installed with node
-* npm is "_the_ package manager for JS."
+* npm is "_the_ package manager for JS." This means, I think, that there are tons of 'packages' of JS available for download, and they would all be installed using npm
+    * to install a package globally (ie on your whole system): `npm install -g <packagename>`
+    * to install a package locally (ie for a project/repo): 
+        * first `npm init -y` from within the folder to create a package.json
+        * `npm install <packagename>` which installs and saves the package as a project dependency
+        * you must also require the package from the js file: `const _ = require('packagename');
+* the node_modules directory is where npm saves any libraries that are required
+    * it shouldn't be checked into version control ie, git
+    * can be recreated anytime using `npm install`
+* all project dependencies are listed in the package.json file, which allows anyone to clone and recreate your project using npm to install whatever it needs to run
 
 ### What is Node used for?
 
