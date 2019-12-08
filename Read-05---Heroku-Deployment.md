@@ -41,5 +41,16 @@ var absPath = "./" + filePath;
 * run `git push heroku master` to specify a remote branch to push to, and your app is now deployed
 * to rename the app: `heroku apps:rename <newnamehere>`
 * run `heroku open` and your app will open in the browser! Wowee!!
+### other notes on heroku and node
+* npm is installed with Node, in case you've ever wondered what it is and where it came from
+* heroku deployment in summary: 
+    * navigate to a git repo, then `heroku create`  (this creates a git remote called heroku that's associated with your local repo)
+    * `git push heroku master` to deploy!
+    * `heroku ps:scale web=1` to ensure the app is running
+    * `heroku open` to open the website
+* you can "define a Procfile" which means you can pick which command starts your app. Example: `web: node index.js` the first word of which indicates this refers to the HTTP routing
+* default is for our apps to run on a single 'web dyno', ie, a free, lightweight container which goes to sleep after some inactivity causing a delay upon waking.
+* "Heroku recognizes an app as Node.js by the existence of a package.json file in the root"!!! Heroku uses this file to install the correct node version and dependencies
 
 Attribution: 'Node.js For Beginners. Deploy Your Blog to Heroku' by Lenny Witman https://howtonode.org/deploy-blog-to-heroku
+'Getting Started on Heroku with Node.js' from https://devcenter.heroku.com/articles/getting-started-with-nodejs?singlepage=true
