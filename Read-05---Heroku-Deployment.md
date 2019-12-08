@@ -15,7 +15,31 @@ response.end();
 * currently it's a local server. Heroku is used to turn local servers into world wide servers
 ### let's deploy with heroku!
 * first login to heroku `heroku login`
-* in your project repo, create the server.js file, 
+* in your project repo, create the server.js file, and declare several variables, including `http` to get access to HTTP function from Node, `fs` allows file system interaction, `path` to handle file paths, and `mime` to determine a file's MIME type.
+* We create a package.json file to install dependencies and contain project info.
+* run `npm install` to create a node_modules folder and resolve dependencies
+* a `send404()` function handles sending an error message when a file doesn't exist.
+* a `serverWorking()` function handles all responses, determining whether to call `send404()` or a `sendPage()` otherwise to return the appropriate content
+* to create the HTTP server:
+```javascript
+var server = http.createServer(function(request, response) {
+  var filePath = false;
+if (request.url == '/') {
+    filePath = "public/index.html";
+  } else {
+    filePath = "public" + request.url;
+  }
+var absPath = "./" + filePath;
+  serverWorking(response, absPath);
+});
+```
+* then start the server: `var port_number = server.listen(process.env.PORT || 3000);`
+(the OR operator allows Heroku to assign a port number other than 3000 to the app)
+* now you can put all your content in the public folder, including index.html and CSS
+* navigate to your project directory, then run `git init` to initialize a repo, and add and commit your files so far
+* then run `heroku create` and heroku will generate a name for your app
+* run `git push heroku master` to specify a remote branch to push to, and your app is now deployed
+* to rename the app: `heroku apps:rename <newnamehere>`
+* run `heroku open` and your app will open in the browser! Wowee!!
 
-
-Attribution: https://howtonode.org/deploy-blog-to-heroku
+Attribution: 'Node.js For Beginners. Deploy Your Blog to Heroku' by Lenny Witman https://howtonode.org/deploy-blog-to-heroku
