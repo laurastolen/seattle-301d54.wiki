@@ -18,4 +18,6 @@ relational databases
     * if the columns contain text, there are many text-specific operators. Examples include LIKE (case insensitive exact string comparison), NOT LIKE (case insensitive exact string INequality), % (use in a string to match zero or more characters), and others
 * note that all strings must be in quotes to differentiate them from SQL keywords 
 ### filtering and sorting results
-* 
+* the DISTINCT keyword allows us to discard rows that have a duplicate column value
+* to sort results by a certain column, in ascending or descending order, use the ORDER BY clause with the column name, then ACS or DESC
+* we can add the LIMIT or OFFSET clauses as well, which will limit the results to a specified subset
