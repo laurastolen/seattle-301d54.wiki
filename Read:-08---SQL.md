@@ -44,5 +44,5 @@ relational databases
 * remove columns: ALTER TABLE table_name DROP column_name
 * rename table: ALTER TABLE table_name RENAME TO new_name
 ### dropping tables
-* using DROP TABLE statement _removes an entire table and it's metadata_, if you're really sure you want to do that. Removes the table schema from the DB entirely
+* using DROP TABLE statement _removes an entire table and its metadata_, if you're really sure you want to do that. Removes the table schema from the DB entirely
     * compare to DELETE which does not do so
