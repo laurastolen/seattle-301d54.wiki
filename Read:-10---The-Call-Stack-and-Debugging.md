@@ -7,7 +7,7 @@
     * any functions that are called _by that function_ are added to the call stack (higher up) and run when their calls are reached 
     * when the currently-being-executed function is finished, the interpreter removes it from the stack and resumes execution of the script where it last left off in the code 
     * a **stack overflow** error results when the stack takes up more space than it had assigned to it
-
+* whenever we invoke a function, it gets added to the call stack until all lines of code within that function have been executed, at which point it is removed from the call stack
 
 
 Attributions:
