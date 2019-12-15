@@ -54,8 +54,12 @@ const slugify = string =>
 slugify(string); // i-will-be-a-url-slug
 ```
 * a _referentially transparent_ function consistently gives the same output for the same input. This happens if it's a pure function and immutable data
-
-
+* treating functions as _first class entities_ means using them as values, and passing them like data
+### Higher Order Functions
+* means that a function either takes functions as arguments, or returns a function as its result
+* eg: filter, map, and reduce
+* imperative vs declarative approaches
+    * the idea is (with declarative approach) to create many smaller and compartmentalized functions that do a tiny thing, and which can then be combined to achieve your end goal
 
 
 Attributions: 
