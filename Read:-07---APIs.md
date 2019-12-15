@@ -10,3 +10,5 @@
 * APIs are how computers perform _redirects_, that is, reference info at another location/from another source
 * the concept of _polymorphism_ means that even though information can come in different formats/languages, it can be accessed in ways that are more universal (namely, GET, POST, DELETE)
     * that's what HTTP is all about
+
+Attribution: https://gist.github.com/brookr/5977550
