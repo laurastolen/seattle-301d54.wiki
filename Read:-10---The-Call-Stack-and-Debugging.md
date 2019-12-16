@@ -21,7 +21,39 @@
 * here's an important point to remember: even though JS has asynchronous functions, _code execution is synchronous_
 
 ## Error Messages and Debugging
-* 
+* we spend a lot of time debugging so it's necessary to understand what we're doing
+### types of error messages
+* reference errors: occur when using variables not yet defined or out of scope
+    * the _Temporal Dead Zone_ or TDZ
+    * fix: declare variables before using (but within the correct scope/code block)
+* syntax errors: occur when you have something in the code that can't be parsed or made sense of (eg, trying to use JSON.parse on an object that is not JSON)
+    * fix: correct the syntax of course
+    * note that some syntax errors can be handled without an error, depending on the browser
+* range errors: occur if you try to manipulate an object and give it an invalid length
+    * one thought is that you shouldn't be manipulating your variables much anyway (remember what we learned about functional programming?)
+* type errors: occur when the data type you're trying to use is incompatible, eg, trying to access the length of a Boolean, or trying to get the property of an undefined
+    * fix: make sure that the thing exists first, then access it
+### debugging
+* just console.log it! 
+* maybe use a breakpoint
+    * select the breakpoint, and when you load the page, you can see what has happened up to the breakpoint, try to evaluate the next line and check to see if all relevant values are what you expect
+    * you can add a _debugger_ statement! In your code, you can add a conditional so the program will stop only if condition is met
+        * super useful if for example you want to stop in the middle of a huge loop
+    * use the debug tab in VSCode and run by F5 as needed
+### call stack
+* is displayed in the error messages! It shows the path your program has taken to reach the point where an error occurred
+* in the dev tools, the 'call stack' shows the history of functions run up to your breakpoint, as well as their parameters (in the 'scope'), and you can step through to see what is being called and with what arguments to help determine where things are going wrong
+    * this is easier to do with named fxs versus anonymous fxs
+* another way to see the _stack trace_ at any point in your code is to `console.trace()` wherever you want to see it!
+### handling errors
+* if errors are not handled correctly, anything in the code after the error will not be executed
+* this is why we use `try` and `catch` - to control what happens (for example, a 404 error/page) as opposed to everything just breaking
+    * is preferred over extensive type checking which is cumbersome to read and maintain
+### tools to avoid runtime errors
+* JS is not compiled. This means that errors happen only at runtime, so you only see them when you actually run your code
+    * there are a variety of tools to help with this, like 'quokka' and linters, also TypeScript (a way to make JS less loosely-typed)
+* don't forget to remove all the debugging stuff before you ACP!!
+
 
 Attributions:
 1. 'Call Stack' - MDN Web Docs, https://developer.mozilla.org/en-US/docs/Glossary/Call_stack
