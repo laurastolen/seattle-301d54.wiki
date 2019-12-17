@@ -12,6 +12,6 @@
 * syntax for including a partial:
     * `<%- include('PARTIAL_FILENAME') %>`
     * don't forget to use the correct filepath
-    * the `<%- %>` tags are allowing us to display 'the unescaped content onto the page...important when using the include() statement since you don't want EJS to escape your HTML characters' (eg the `<` `>`)
+    * the `<%- %>` tags are allowing us to display 'the unescaped content onto the page...important when using the include() statement since you don't want EJS to escape your HTML characters' (eg the `<` and `>`)
 
 Attribution: 'EJS Partials' by Hensle Joseph, https://medium.com/@henslejoseph/ejs-partials-f6f102cb7433
