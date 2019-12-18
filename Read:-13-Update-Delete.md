@@ -14,9 +14,17 @@
 * the action value should be a file on the server that can handle the incoming data and responds appropriately
 #### The Method Attribute
 * _method_ defines how data is sent
-* 
+* most common methods are POST and GET
+* an HTTP request contains 1) a header that has global metadata about the browser's capabilities, and 2) a body that contains info for the server to process the request
+#### The GET Method
+* _get_ is used by the browser to ask the server to send a resource
+* with a GET, the user will see the data in the URL
+#### The POST Method
+* _post_ is how the browser talks to the server when asking for a response that takes into account the data in the body of the HTTP request
+* user does not see data in the URL
 #### Viewing HTTP Requests
-
+* HTTP requests aren't displayed to the user
+* use the chrome dev tools if you want to see them
 ### Retrieving Data on Server Side
 #### Examples
 
