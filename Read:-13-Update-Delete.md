@@ -26,10 +26,15 @@
 * HTTP requests aren't displayed to the user
 * use the chrome dev tools if you want to see them
 ### Retrieving Data on Server Side
+* regardless of HTTP method, the server receives a string that must be parsed in order to get the data, which comes as a list of key/value pairs.
+    * How to access depends on the development platform you're using
 #### Examples
-
+* It's common to use a nice user-friendly framework for form handling like Django, Express, or Rails
 ## Sending Files
+* sending files with HTML forms is special because files are considered binary data (as opposed to all other data which is text data)
+* as a result, there are special requirements
 #### The enctype Attribute
+* _enctype_ attribute allows you to specify the value of content-type 
 
 ## Security Issues
 #### XSS and CSRF
