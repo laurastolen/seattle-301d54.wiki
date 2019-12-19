@@ -1,5 +1,5 @@
 # Database Normalization
-
+* 
 ## Reasons For Normalization
 
 ## Data Duplication and Modification Anomalies
