@@ -19,8 +19,11 @@
 * leading technology companies still struggle to show a workforce that is representative of the US population.
 * women (who are 51% of the population) are underrepresented, as are Latino and Black people
 * data visualizations are awesome, but it's important to keep in mind that they are not the whole story (as is true with most uses of statistics in popular culture)
-* I would love to see a similar visualization that breaks down representation by job title. For instance, what does the representation look like at the SDE level, at the SDE manager level, and at the upper management level? I'm guessing they don't look any better
+* I would love to see a similar visualization that breaks down representation by job title. For instance, what does the representation look like at the SDE level, at the SDE manager level, and at the upper management level? I'm guessing things don't look better as you climb up the old corporate ladder
 * takeaway: at least most of these companies are doing better than congress
+
+## Why Diversity Matters
 
 Attributions: 'Silicon Valley’s gender gap is the result of computer-game marketing 20 years ago' by T.L. Andrews, https://qz.com/911737/silicon-valleys-gender-gap-is-the-result-of-computer-game-marketing-20-years-ago/
 'Diversity in Tech' data visualization, https://informationisbeautiful.net/visualizations/diversity-in-tech/
+'Why diversity matters to your tech company' by Joelle Emerson, https://www.usatoday.com/story/tech/columnist/2015/07/21/why-diversity-matters-your-tech-company/30419871/
