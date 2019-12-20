@@ -20,4 +20,5 @@
 * 1NF: data 'is stored in relational tables with each column containing atomic values. No repeating groups of columns'
 * 2NF: 'the table is in first normal form and all the columns depend on the table's primary key'
 * 3NF: 'the table is in second normal form and all of its columns are not transitively dependent on the primary key'
+
 Attribution: 'Database Normalization (Explained in Simple English)', https://www.essentialsql.com/get-ready-to-learn-sql-database-normalization-explained-in-simple-english/
