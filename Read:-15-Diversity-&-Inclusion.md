@@ -23,6 +23,16 @@
 * takeaway: at least most of these companies are doing better than congress
 
 ## Why Diversity Matters
+* companies should identify why diversity matters to them, and what their goals and plan of action is to address diversity concerns
+* diversity efforts are more successful when company leaders actually care and help drive the effort
+* here are some good reasons why companies should improve diversity:
+    * diverse teams are smarter, more creative, and better at problem-solving
+    * diverse companies earn more money (hopefully this is not the driving factor behind diversity efforts)
+    * a homogeneous workforce misses out on talent from other pools (relating to the fact that homogeneous companies are worse problem-solvers and less profitable)
+    * diverse companies better serve diverse users/clients/customers
+        * eg, Twitter as a company is disproportionately white, and so are its users
+    * morals
+        * tech careers are higher paying and more in demand, so excluding large swaths of people from these careers is related to socioeconomic inequality and helps institutionalize that disparity
 
 Attributions: 'Silicon Valley’s gender gap is the result of computer-game marketing 20 years ago' by T.L. Andrews, https://qz.com/911737/silicon-valleys-gender-gap-is-the-result-of-computer-game-marketing-20-years-ago/
 'Diversity in Tech' data visualization, https://informationisbeautiful.net/visualizations/diversity-in-tech/
